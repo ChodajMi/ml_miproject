@@ -1,0 +1,5 @@
+body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+.card-title { font-weight: 600; }
+#resultName { font-size: 1.5rem; }
+#resultNotes { font-size: 1rem; color: #555; }
+.img-thumbnail { max-width: 100%; height: auto; }
